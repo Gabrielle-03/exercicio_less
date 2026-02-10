@@ -1,0 +1,24 @@
+{
+  "name": "less",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Gabrielle-03/exercicio_less#readme",
+  "bugs": {
+    "url": "https://github.com/Gabrielle-03/exercicio_less/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gabrielle-03/exercicio_less.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "less": "lessc ./src/styles/main.less ./build/styles/main.css",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "less": "^4.5.1"
+  }
+}
